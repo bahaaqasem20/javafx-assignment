@@ -1,0 +1,29 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/Other/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : Aug 10, 2025, 11:05:25 AM
+    Author     : BahaaEldeen Qasem
+    University ID: 120210574
+*/
+
+.root{
+    -fx-text-fill: black;
+    -fx-background-color: #f4f4f4;
+    -fx-font-size: 12;
+    -fx-font-weight: bold;
+}
+#title-label{
+    -fx-text-fill: black;
+    -fx-font-weight: bold;
+}
+.button{
+    -fx-background-color: darkgreen;
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-padding: 8;
+}
+
